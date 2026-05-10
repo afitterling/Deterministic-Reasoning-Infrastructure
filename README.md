@@ -35,7 +35,8 @@ The principle: the machine derives, the human decides.
 
 ## Applications
 
-- **Financing** — Credit decisioning, underwriting, and capital allocation where every approval or denial must be traceable to evidence, replayable for audit, and defensible to regulators.
+- **Financing** — Credit decisioning, underwriting, and capital allocation where every approval or denial must be traceable to evidence, replayable for audit, and defensible to regulators. Acts as an allocation control plane: the deterministic layer that governs where capital moves, under what conditions, and with what justification.
+- **Market pulse and regime-aware allocation** — Continuous read of market state (volatility, liquidity, correlation, flow) classified into discrete regimes, with allocation logic that responds deterministically to each regime. Regime transitions are explicit events with timestamps and evidence, making both the signal and the resulting reallocation fully backtestable and auditable.
 - **Security** — Access control, threat scoring, and incident response logic where false positives carry cost and every action needs a clean chain of justification.
 - **Evidence-based processes** — Compliance workflows, claims adjudication, regulatory review, and any decision pipeline where "show your work" is a hard requirement, not a nice-to-have.
 - **Backtestable strategy and policy engines** — Quantitative strategies, policy rule sets, and operational playbooks that must be validated against historical conditions before deployment.
