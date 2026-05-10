@@ -22,6 +22,17 @@ Regulated sectors — finance, healthcare, legal, infrastructure — need decisi
 
 This engine treats reasoning as infrastructure: predictable, verifiable, and replayable. The same properties that make traditional infrastructure (databases, message queues) trustworthy at scale — determinism, observability, recoverability — are applied to inference.
 
+## Human oversight
+
+This system is designed to operate under human control, not in place of it. Decisions are produced, justified, and presented for review — humans remain the authority over consequential outcomes.
+
+- **Human-in-the-loop by default** — Operators can inspect, override, or veto any conclusion before it takes effect. The engine surfaces reasoning, not just results.
+- **Decision support, not decision replacement** — Outputs are framed as evidence and derivations that inform a human judgment, particularly in high-stakes or regulated contexts.
+- **Reviewable on demand** — Because every inference is reproducible and inspectable, after-the-fact review by humans (auditors, regulators, domain experts) is a first-class workflow, not an afterthought.
+- **Configurable autonomy** — Automation thresholds are explicit and adjustable per use case. Routine, low-risk decisions can be automated; consequential ones escalate to a human.
+
+The principle: the machine derives, the human decides.
+
 ## Applications
 
 - **Financing** — Credit decisioning, underwriting, and capital allocation where every approval or denial must be traceable to evidence, replayable for audit, and defensible to regulators.
