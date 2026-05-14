@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', Menlo, monospace">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="1" stop-color="#101822"/>
+    </linearGradient>
+    <pattern id="grid2" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1a2230" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="chaosBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c0f12"/>
+      <stop offset="1" stop-color="#0f0a0c"/>
+    </linearGradient>
+    <linearGradient id="orderBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0f1620"/>
+      <stop offset="1" stop-color="#0a1018"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg2)"/>
+  <rect width="1600" height="900" fill="url(#grid2)" opacity="0.4"/>
+
+  <!-- header -->
+  <g transform="translate(80,90)">
+    <text fill="#e8c474" font-size="13" letter-spacing="4">PERMANENT CODE FOR AI · COMPARISON</text>
+    <text y="58" fill="#f4f0e6" font-size="48" font-weight="700">Same input. Different worlds.</text>
+    <text y="92" fill="#7d8896" font-size="18">What happens when one of your agents goes off-script at 3:14 AM.</text>
+  </g>
+
+  <!-- LEFT PANEL : Probabilistic chaos -->
+  <g transform="translate(80,210)">
+    <rect x="0" y="0" width="700" height="600" fill="url(#chaosBg)" stroke="#3a1f24" stroke-width="1"/>
+    <g transform="translate(28,42)">
+      <rect x="0" y="0" width="10" height="10" fill="#c25555"/>
+      <text x="22" y="10" fill="#c25555" font-size="13" letter-spacing="3">WITHOUT PERMANENT CODE</text>
+      <text y="42" fill="#f4f0e6" font-size="28" font-weight="600">Probabilistic agent.</text>
+      <text y="74" fill="#9aa6b3" font-size="16">Same prompt. Same data. Different answer.</text>
+    </g>
+
+    <!-- decision trace lines, jagged -->
+    <g transform="translate(40,180)" stroke="#c25555" stroke-width="1.5" fill="none" opacity="0.85">
+      <path d="M0,40 L60,40 L60,80 L140,80 L140,30 L220,30 L220,70 L300,70 L300,110 L380,110 L380,55 L460,55 L460,95 L540,95 L540,20 L620,20"/>
+      <path d="M0,140 L60,140 L60,100 L140,100 L140,160 L220,160 L220,120 L300,120 L300,180 L380,180 L380,140 L460,140 L460,200 L540,200 L540,150 L620,150" opacity="0.55"/>
+      <path d="M0,240 L60,240 L60,290 L140,290 L140,220 L220,220 L220,280 L300,280 L300,250 L380,250 L380,310 L460,310 L460,260 L540,260 L540,300 L620,300" opacity="0.35"/>
+    </g>
+
+    <!-- run labels -->
+    <g transform="translate(40,180)" font-size="11" fill="#7d8896">
+      <text x="630" y="24">run #1</text>
+      <text x="630" y="155">run #2</text>
+      <text x="630" y="265">run #3</text>
+    </g>
+
+    <!-- outcome callouts -->
+    <g transform="translate(40,510)">
+      <rect x="0" y="0" width="200" height="56" fill="#1a0f12" stroke="#5a2a2a"/>
+      <text x="14" y="22" fill="#c25555" font-size="11" letter-spacing="2">RUN #1</text>
+      <text x="14" y="42" fill="#e8eef7" font-size="14">APPROVE €420k</text>
+      <rect x="220" y="0" width="200" height="56" fill="#1a0f12" stroke="#5a2a2a"/>
+      <text x="234" y="22" fill="#c25555" font-size="11" letter-spacing="2">RUN #2</text>
+      <text x="234" y="42" fill="#e8eef7" font-size="14">DENY</text>
+      <rect x="440" y="0" width="200" height="56" fill="#1a0f12" stroke="#5a2a2a"/>
+      <text x="454" y="22" fill="#c25555" font-size="11" letter-spacing="2">RUN #3</text>
+      <text x="454" y="42" fill="#e8eef7" font-size="14">ESCALATE — no reason</text>
+    </g>
+
+    <!-- bottom label -->
+    <g transform="translate(40,592)">
+      <text fill="#c25555" font-size="13" letter-spacing="2">→ THE REASONING NO LONGER EXISTS.</text>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL : Permanent code -->
+  <g transform="translate(820,210)">
+    <rect x="0" y="0" width="700" height="600" fill="url(#orderBg)" stroke="#3a3220" stroke-width="1"/>
+    <g transform="translate(28,42)">
+      <rect x="0" y="0" width="10" height="10" fill="#e8c474"/>
+      <text x="22" y="10" fill="#e8c474" font-size="13" letter-spacing="3">WITH PERMANENT CODE</text>
+      <text y="42" fill="#f4f0e6" font-size="28" font-weight="600">Deterministic derivation.</text>
+      <text y="74" fill="#9aa6b3" font-size="16">Same input. Same output. Always.</text>
+    </g>
+
+    <!-- clean stepped path - three runs overlap exactly -->
+    <g transform="translate(40,180)" stroke="#e8c474" stroke-width="2" fill="none">
+      <path d="M0,90 L60,90 L60,130 L140,130 L140,80 L220,80 L220,120 L300,120 L300,160 L380,160 L380,105 L460,105 L460,145 L540,145 L540,70 L620,70"/>
+    </g>
+    <!-- ghost overlay to imply 3 runs identical -->
+    <g transform="translate(40,180)" stroke="#e8c474" stroke-width="2" fill="none" opacity="0.35">
+      <path d="M0,90 L60,90 L60,130 L140,130 L140,80 L220,80 L220,120 L300,120 L300,160 L380,160 L380,105 L460,105 L460,145 L540,145 L540,70 L620,70" transform="translate(0,2)"/>
+      <path d="M0,90 L60,90 L60,130 L140,130 L140,80 L220,80 L220,120 L300,120 L300,160 L380,160 L380,105 L460,105 L460,145 L540,145 L540,70 L620,70" transform="translate(0,-2)"/>
+    </g>
+
+    <!-- node dots -->
+    <g transform="translate(40,180)" fill="#e8c474">
+      <circle cx="0" cy="90" r="3"/>
+      <circle cx="60" cy="130" r="3"/>
+      <circle cx="140" cy="80" r="3"/>
+      <circle cx="220" cy="120" r="3"/>
+      <circle cx="300" cy="160" r="3"/>
+      <circle cx="380" cy="105" r="3"/>
+      <circle cx="460" cy="145" r="3"/>
+      <circle cx="540" cy="70" r="3"/>
+      <circle cx="620" cy="70" r="3"/>
+    </g>
+
+    <!-- run labels -->
+    <g transform="translate(40,180)" font-size="11" fill="#7d8896">
+      <text x="630" y="74">run #1</text>
+      <text x="630" y="88">run #2</text>
+      <text x="630" y="102">run #3</text>
+    </g>
+
+    <!-- outcome callouts -->
+    <g transform="translate(40,510)">
+      <rect x="0" y="0" width="200" height="56" fill="#15110a" stroke="#5a4a22"/>
+      <text x="14" y="22" fill="#e8c474" font-size="11" letter-spacing="2">RUN #1</text>
+      <text x="14" y="42" fill="#e8eef7" font-size="14">APPROVE €420k</text>
+      <rect x="220" y="0" width="200" height="56" fill="#15110a" stroke="#5a4a22"/>
+      <text x="234" y="22" fill="#e8c474" font-size="11" letter-spacing="2">RUN #2</text>
+      <text x="234" y="42" fill="#e8eef7" font-size="14">APPROVE €420k</text>
+      <rect x="440" y="0" width="200" height="56" fill="#15110a" stroke="#5a4a22"/>
+      <text x="454" y="22" fill="#e8c474" font-size="11" letter-spacing="2">RUN #3</text>
+      <text x="454" y="42" fill="#e8eef7" font-size="14">APPROVE €420k</text>
+    </g>
+
+    <!-- bottom label -->
+    <g transform="translate(40,592)">
+      <text fill="#e8c474" font-size="13" letter-spacing="2">→ THE DERIVATION IS REPLAYABLE. FOREVER.</text>
+    </g>
+  </g>
+
+  <!-- footer -->
+  <g transform="translate(80,855)" fill="#6f7a87" font-size="12">
+    <text>The machine derives. The human decides. The record persists.</text>
+  </g>
+  <g transform="translate(1520,855)" fill="#6f7a87" font-size="12" text-anchor="end">
+    <text>Deterministic Reasoning Infrastructure</text>
+  </g>
+</svg>
